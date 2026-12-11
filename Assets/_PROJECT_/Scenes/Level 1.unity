@@ -768,34 +768,6 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 6352329642030498738, guid: 941641cd12a8a4596aff2b8481bcf1d5, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.018842101
-      objectReference: {fileID: 0}
-    - target: {fileID: 6352329642030498738, guid: 941641cd12a8a4596aff2b8481bcf1d5, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.568419
-      objectReference: {fileID: 0}
-    - target: {fileID: 6352329642030498738, guid: 941641cd12a8a4596aff2b8481bcf1d5, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -2.2851872
-      objectReference: {fileID: 0}
-    - target: {fileID: 6352329642030498738, guid: 941641cd12a8a4596aff2b8481bcf1d5, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6352329642030498738, guid: 941641cd12a8a4596aff2b8481bcf1d5, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6352329642030498738, guid: 941641cd12a8a4596aff2b8481bcf1d5, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6352329642030498738, guid: 941641cd12a8a4596aff2b8481bcf1d5, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 6889740752874401628, guid: 941641cd12a8a4596aff2b8481bcf1d5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -17.096
@@ -12832,7 +12804,7 @@ LineRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Positions:
   - {x: 10.641632, y: 6.43761, z: 20.329693}
@@ -24805,7 +24777,7 @@ MonoBehaviour:
   ShoulderOffset: {x: 0.03, y: 0.55, z: -1.82}
   VerticalArmLength: 0.4
   CameraSide: 1
-  CameraDistance: 2
+  CameraDistance: 4.5
   AvoidObstacles:
     Enabled: 0
     CollisionFilter:
@@ -24867,7 +24839,7 @@ Transform:
   m_GameObject: {fileID: 2089848099}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.23307654, z: -0, w: 0.9724585}
-  m_LocalPosition: {x: -18.800922, y: 7.9700003, z: -20.412558}
+  m_LocalPosition: {x: -19.934208, y: 7.9700003, z: -22.640934}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
