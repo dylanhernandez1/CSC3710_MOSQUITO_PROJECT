@@ -21,12 +21,12 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
         // You can request URP color texture and depth buffer as inputs by uncommenting the line below,
         // URP will ensure copies of these resources are available for sampling before executing the render pass.
         // Only uncomment it if necessary, it will have a performance impact, especially on mobiles and other TBDR GPUs where it will break render passes.
-        //m_ScriptablePass.ConfigureInput(ScriptableRenderPassInput.Color | ScriptableRenderPassInput.Depth);
+        m_ScriptablePass.ConfigureInput(ScriptableRenderPassInput.Color | ScriptableRenderPassInput.Depth);
 
         // You can request URP to render to an intermediate texture by uncommenting the line below.
         // Use this option for passes that do not support rendering directly to the backbuffer.
         // Only uncomment it if necessary, it will have a performance impact, especially on mobiles and other TBDR GPUs where it will break render passes.
-        //m_ScriptablePass.requiresIntermediateTexture = true;
+        m_ScriptablePass.requiresIntermediateTexture = true;
     }
 
     // Here you can inject one or multiple render passes in the renderer.
@@ -64,6 +64,7 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
         private class CompositePassData
         {
             public Material compositeMaterial;
+            public TextureHandle cameraColor;
             public TextureHandle maskHandle;
         }
 
@@ -79,7 +80,7 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
         {
             Blitter.BlitTexture(
                 context.cmd,
-                data.maskHandle,
+                data.cameraColor,
                 new Vector4(1, 1, 0, 0),
                 data.compositeMaterial,
                 0
@@ -109,6 +110,7 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
             maskDesc.clearColor = Color.black;
 
             TextureHandle skeetMaskHandle = renderGraph.CreateTexture(maskDesc);
+
             
             // This adds a raster render pass to the graph, specifying the name and the data type that will be passed to the ExecutePass function.
             using (var builder = renderGraph.AddRasterRenderPass<MaskPassData>(passName, out var passData))
@@ -183,14 +185,24 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
                 builder.SetRenderFunc((MaskPassData data, RasterGraphContext context) => ExecutePass(data, context));
             }
 
+            // Cannot read and write to the same texture (activeColorTexture)
+            TextureDesc outputDesc = resourceData.activeColorTexture.GetDescriptor(renderGraph);
+
+            outputDesc.name = "Skeet Vision Output";
+            outputDesc.clearBuffer = false; // Don't clear bc we are overwriting every pixel
+
+            TextureHandle outputHandle = renderGraph.CreateTexture(outputDesc);
 
             // Composite pass
             using (var builder = renderGraph.AddRasterRenderPass<CompositePassData>(passName, out var passData))
             {
                 passData.compositeMaterial = settings.skeetVisionCompositeMaterial;
                 passData.maskHandle = skeetMaskHandle;
+               
+                passData.cameraColor = resourceData.activeColorTexture;
 
                 builder.UseTexture(passData.maskHandle, AccessFlags.Read);
+                builder.UseTexture(passData.cameraColor, AccessFlags.Read);
 
                 builder.UseGlobalTexture(
                     Shader.PropertyToID("_SkeetVisionMask"),
@@ -198,13 +210,16 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
                 );
 
                 builder.SetRenderAttachment(
-                    resourceData.activeColorTexture,
+                    outputHandle,
                     0,
                     AccessFlags.Write
                 );
-
+                
                 builder.SetRenderFunc((CompositePassData data, RasterGraphContext context) => ExecuteCompositePass(data, context));
             }
+
+            // Tell URP to continue with the correct modified output
+            resourceData.cameraColor = outputHandle;
         }
     }
 }
