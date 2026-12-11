@@ -778,6 +778,10 @@ GameObject:
   - component: {fileID: 2230769747566652275}
   - component: {fileID: 4639025610693745820}
   - component: {fileID: -7205603177102129630}
+  - component: {fileID: 7357115688847892286}
+  - component: {fileID: 4477997949502222956}
+  - component: {fileID: 3178624254575077240}
+  - component: {fileID: 8574409627027054446}
   m_Layer: 8
   m_Name: Lil skeet
   m_TagString: Player
@@ -813,7 +817,7 @@ Rigidbody:
   serializedVersion: 5
   m_Mass: 1
   m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_AngularDamping: 20.67
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -828,7 +832,7 @@ Rigidbody:
   m_UseGravity: 0
   m_IsKinematic: 0
   m_Interpolate: 1
-  m_Constraints: 112
+  m_Constraints: 80
   m_CollisionDetection: 2
 --- !u!114 &4452541911570831544
 MonoBehaviour:
@@ -929,7 +933,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -1014,6 +1018,77 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &7357115688847892286
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3789315389885475348}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e3e4a63d29159f4a9ae5cfd0f06b9f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlightController
+  moveSpeed: 35
+  pitchLimit: 80
+  mouseSensitivity: 0.1
+  maxFloatHeight: 100
+  minFloatHeight: 0
+  _freeLookCamera: {fileID: 8412592926167026518}
+--- !u!114 &4477997949502222956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3789315389885475348}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bcda975a5eb8b6408ab41c461d43c6c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TogglePlayerManager
+  brain: {fileID: 9172468467470383214}
+  noclipScript: {fileID: 4452541911570831544}
+  flight: {fileID: 7357115688847892286}
+  bloodPreFab: {fileID: 3497674227057355505, guid: 7c677db5cedb1014ab72380ec886a970, type: 3}
+--- !u!114 &3178624254575077240
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3789315389885475348}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e924e044f73e7614a82e2caf151d1ba3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundEffectPlayer
+  _audioSource: {fileID: -7205603177102129630}
+  _biteClip: {fileID: 8300000, guid: 6d954cb5be805bc4198646e9bdeb6801, type: 3}
+  _doorClip: {fileID: 8300000, guid: 36bfa061a6b82d44d8fd4da280d0bb8f, type: 3}
+--- !u!95 &8574409627027054446
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3789315389885475348}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &3995139988698529275
 GameObject:
   m_ObjectHideFlags: 0
@@ -1140,6 +1215,8 @@ GameObject:
   - component: {fileID: 8412592926167026518}
   - component: {fileID: 6054898177171926254}
   - component: {fileID: 5876297495521153260}
+  - component: {fileID: 9172468467470383214}
+  - component: {fileID: 2923344696681495696}
   m_Layer: 8
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1193,9 +1270,9 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.3
+  near clip plane: 0.02
   far clip plane: 1000
-  field of view: 60
+  field of view: 60.000004
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -1265,6 +1342,59 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &9172468467470383214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4458863034076568588}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72ece51f2901e7445ab60da3685d6b5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineBrain
+  ShowDebugText: 0
+  ShowCameraFrustum: 1
+  IgnoreTimeScale: 0
+  WorldUpOverride: {fileID: 0}
+  ChannelMask: -1
+  UpdateMethod: 2
+  BlendUpdateMethod: 1
+  LensModeOverride:
+    Enabled: 0
+    DefaultMode: 2
+  DefaultBlend:
+    Style: 1
+    Time: 2
+    CustomCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  CustomBlends: {fileID: 0}
+--- !u!114 &2923344696681495696
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4458863034076568588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c68d36b81073f314695f8d2988465182, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraCollisionScript
+  _pivot: {fileID: 2849294667262686920}
+  _collisionMask:
+    serializedVersion: 2
+    m_Bits: 255
+  _radius: 0.2
+  _bufferDistance: 0.05
+  _minDistance: 0.3
+  _returnSpeed: 6
+  _hideDistance: 1.25
 --- !u!1 &4860508216567014483
 GameObject:
   m_ObjectHideFlags: 0
