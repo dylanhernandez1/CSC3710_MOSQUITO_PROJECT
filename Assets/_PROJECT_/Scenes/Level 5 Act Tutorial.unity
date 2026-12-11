@@ -2431,11 +2431,19 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1896682587}
+    m_TransformParent: {fileID: 927876882}
     m_Modifications:
     - target: {fileID: 1204425006901918, guid: d8c04594c182fb34b9c6974811467766, type: 3}
       propertyPath: m_Name
       value: Bottle Prefab (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1204425006901918, guid: d8c04594c182fb34b9c6974811467766, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1921791454939134, guid: d8c04594c182fb34b9c6974811467766, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 4158374249866344, guid: d8c04594c182fb34b9c6974811467766, type: 3}
       propertyPath: m_LocalScale.x
@@ -2451,15 +2459,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4158374249866344, guid: d8c04594c182fb34b9c6974811467766, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 115.60836
+      value: 1.7300014
       objectReference: {fileID: 0}
     - target: {fileID: 4158374249866344, guid: d8c04594c182fb34b9c6974811467766, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -5.93308
+      value: -0.76
       objectReference: {fileID: 0}
     - target: {fileID: 4158374249866344, guid: d8c04594c182fb34b9c6974811467766, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -21.81061
+      value: -0.11000013
       objectReference: {fileID: 0}
     - target: {fileID: 4158374249866344, guid: d8c04594c182fb34b9c6974811467766, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2814,6 +2822,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1400628639669260205, guid: 0eccb4b058d87c540a5e14de2a9a7acf, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 2676721439476709451, guid: 0eccb4b058d87c540a5e14de2a9a7acf, type: 3}
       propertyPath: m_Color.b
       value: 0.06298852
@@ -2830,10 +2842,6 @@ PrefabInstance:
       propertyPath: m_SortingOrder
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 3148224822290892647, guid: 0eccb4b058d87c540a5e14de2a9a7acf, type: 3}
-      propertyPath: m_Icon
-      value: 
-      objectReference: {fileID: 3936346786652291628, guid: 0000000000000000d000000000000000, type: 0}
     - target: {fileID: 3148224822290892647, guid: 0eccb4b058d87c540a5e14de2a9a7acf, type: 3}
       propertyPath: m_Name
       value: PheromoneSplat
@@ -2861,6 +2869,10 @@ PrefabInstance:
     - target: {fileID: 3298182723867780709, guid: 0eccb4b058d87c540a5e14de2a9a7acf, type: 3}
       propertyPath: currentEffectActionBubbleText
       value: <sprite=11>
+      objectReference: {fileID: 0}
+    - target: {fileID: 3766434133517978450, guid: 0eccb4b058d87c540a5e14de2a9a7acf, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 7100164250724021683, guid: 0eccb4b058d87c540a5e14de2a9a7acf, type: 3}
       propertyPath: m_LocalScale.x
@@ -3444,6 +3456,78 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 888019372}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &896778316
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 896778318}
+  - component: {fileID: 896778317}
+  m_Layer: 0
+  m_Name: SkeetVisionManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &896778317
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 896778316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af260baa6f1f54ab58e5966ce6a31da3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SkeetVisionManager
+  compositeMaterial: {fileID: 2100000, guid: 6526bdb12870e42a5827f914c8e568b5, type: 2}
+  intensity: 0
+  fadeDuration: 1
+  fadeInCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  shouldSkeetVisionBeActive: 0
+--- !u!4 &896778318
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 896778316}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.92338, y: 0.12589, z: -0.2236}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &927876877
 GameObject:
   m_ObjectHideFlags: 0
@@ -3457,7 +3541,7 @@ GameObject:
   - component: {fileID: 927876880}
   - component: {fileID: 927876879}
   - component: {fileID: 927876878}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Action Item (1)
   m_TagString: ActionItem
   m_Icon: {fileID: 7250588514170254948, guid: 0000000000000000d000000000000000, type: 0}
@@ -3573,6 +3657,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1650608061}
   - {fileID: 1636665776}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -10237,7 +10322,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1636665776}
   - component: {fileID: 1636665775}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: BindingLine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11053,7 +11138,6 @@ Transform:
   - {fileID: 960112076}
   - {fileID: 827890302}
   - {fileID: 1330467376}
-  - {fileID: 1650608061}
   - {fileID: 1684414480}
   - {fileID: 62458707}
   - {fileID: 1278044710}
@@ -11436,6 +11520,7 @@ MonoBehaviour:
   _endTrigger: 
   _taskTime: 30
   _location: {fileID: 57048931}
+  _sprite: 8
 --- !u!65 &2141278720
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -12003,3 +12088,4 @@ SceneRoots:
   - {fileID: 927876882}
   - {fileID: 345820071}
   - {fileID: 1896682587}
+  - {fileID: 896778318}

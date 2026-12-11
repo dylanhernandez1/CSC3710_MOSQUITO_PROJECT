@@ -80,20 +80,19 @@ Shader "Custom/SkeetVisionComposite"
                         float fogAmount = saturate(
                             (eyeDepth - _NormalTintFogStart) / _NormalTintFogFalloff
                         );
+                        float4 fogColor = _NormalTint * fogAmount;
+
+                        float4 tintColor = normalize(lerp(_SecondaryTint, fogColor, min(_Intensity, _FogDensity)));
 
                         //return float4(rawDepth, rawDepth, rawDepth, 1);
-                        float4 baseColor = lerp(
+                        return lerp(
                             texColor, 
-                            _SecondaryTint, 
+                            tintColor, 
                             min(
                                 _Intensity, 
                                 _NormalTintBound
                             ) 
                         );
-
-                        float4 fogColor = _NormalTint * fogAmount;
-
-                        return normalize(lerp(baseColor, fogColor, min(_Intensity, _FogDensity)));
                     }
                     
                     else

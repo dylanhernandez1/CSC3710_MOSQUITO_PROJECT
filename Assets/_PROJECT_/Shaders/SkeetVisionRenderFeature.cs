@@ -146,7 +146,7 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
 
                 // Only consider opaque objects on our selected layer.
                 FilteringSettings filterSettings = new FilteringSettings(
-                    RenderQueueRange.opaque,
+                    RenderQueueRange.all,
                     settings.highlightLayer
                 );
 
@@ -155,7 +155,8 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
                 {
                     new ShaderTagId("UniversalForward"),
                     new ShaderTagId("UniversalForwardOnly"),
-                    new ShaderTagId("SRPDefaultUnlit")
+                    new ShaderTagId("SRPDefaultUnlit"),
+                    new ShaderTagId("Universal2D"),
                 };
 
                 // Describe how Unity should draw the selected objects.
@@ -204,7 +205,7 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
                 builder.UseTexture(passData.maskHandle, AccessFlags.Read);
                 builder.UseTexture(passData.cameraColor, AccessFlags.Read);
                 builder.UseTexture(resourceData.cameraDepthTexture, AccessFlags.Read);
-                
+
                 builder.UseGlobalTexture(
                     Shader.PropertyToID("_SkeetVisionMask"),
                     AccessFlags.Read

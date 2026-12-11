@@ -62,6 +62,8 @@ public class SkeetVisionManager : MonoBehaviour
 
         inTransition = false;
         hasSkeetVisionActive = true;
+
+        intensity = 1f;
     }
 
     IEnumerator FadeOutSkeetVision(float duration)
@@ -79,5 +81,7 @@ public class SkeetVisionManager : MonoBehaviour
 
         inTransition = false;
         hasSkeetVisionActive = false;
+
+        intensity = 0f;
     }
 }
