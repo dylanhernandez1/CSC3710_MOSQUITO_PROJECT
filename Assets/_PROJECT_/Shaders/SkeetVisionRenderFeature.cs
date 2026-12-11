@@ -203,7 +203,8 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
 
                 builder.UseTexture(passData.maskHandle, AccessFlags.Read);
                 builder.UseTexture(passData.cameraColor, AccessFlags.Read);
-
+                builder.UseTexture(resourceData.cameraDepthTexture, AccessFlags.Read);
+                
                 builder.UseGlobalTexture(
                     Shader.PropertyToID("_SkeetVisionMask"),
                     AccessFlags.Read
