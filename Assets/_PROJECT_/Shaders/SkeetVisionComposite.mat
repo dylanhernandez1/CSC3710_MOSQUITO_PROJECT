@@ -39,17 +39,17 @@ Material:
     m_TexEnvs: []
     m_Ints: []
     m_Floats:
-    - _FogDensity: 0.97
+    - _FogDensity: 0.94
     - _HighlightEdgeStrength: 0.36
     - _HighlightEdgeWidth: 8.4
-    - _Intensity: 0
+    - _Intensity: 1
     - _NormalTintBound: 1
-    - _NormalTintFogFalloff: 32
+    - _NormalTintFogFalloff: 86.9
     - _NormalTintFogStart: 8
     - _TintNormal: 1
     m_Colors:
     - _HighlightTint: {r: 0.82, g: 0.62, b: 0.24699995, a: 1}
-    - _NormalTint: {r: 0.11320752, g: 0, b: 0, a: 1}
+    - _NormalTint: {r: 0.11372549, g: 0, b: 0.0021608716, a: 1}
     - _SecondaryTint: {r: 0.11213957, g: 0.33428994, b: 0.5283019, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

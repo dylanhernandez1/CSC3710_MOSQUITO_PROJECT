@@ -7046,6 +7046,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8915947047751648784}
+  - component: {fileID: 6933610181892921304}
   m_Layer: 8
   m_Name: Effects
   m_TagString: Untagged
@@ -7069,6 +7070,46 @@ Transform:
   - {fileID: 9076815496559498418}
   m_Father: {fileID: 6889740752874401628}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6933610181892921304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8930511924677066852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af260baa6f1f54ab58e5966ce6a31da3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SkeetVisionManager
+  compositeMaterial: {fileID: 2100000, guid: 6526bdb12870e42a5827f914c8e568b5, type: 2}
+  intensity: 0
+  fadeDuration: 1
+  fadeInCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  shouldSkeetVisionBeActive: 0
 --- !u!1 &9182848731572985326
 GameObject:
   m_ObjectHideFlags: 0
