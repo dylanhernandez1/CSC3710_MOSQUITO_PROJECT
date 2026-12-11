@@ -5,9 +5,6 @@ using UnityEngine.Rendering.Universal;
 using UnityEngine.Rendering.RenderGraphModule;
 using UnityEngine.UI;
 
-// DEbug
-using UnityEngine.Rendering.RenderGraphModule.Util;
-
 public class SkeetVisionRenderFeature : ScriptableRendererFeature
 {
     [SerializeField] SkeetVisionRenderFeatureSettings settings;
@@ -19,7 +16,7 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
         m_ScriptablePass = new SkeetVisionRenderFeaturePass(settings);
 
         // Configures where the render pass should be injected.
-        m_ScriptablePass.renderPassEvent = RenderPassEvent.AfterRenderingPostProcessing;//RenderPassEvent.AfterRenderingOpaques;
+        m_ScriptablePass.renderPassEvent = RenderPassEvent.BeforeRenderingPostProcessing;
 
         // You can request URP color texture and depth buffer as inputs by uncommenting the line below,
         // URP will ensure copies of these resources are available for sampling before executing the render pass.
@@ -45,6 +42,7 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
     {
         public LayerMask highlightLayer;
         public Material maskMaterial;
+        public Material skeetVisionCompositeMaterial;
     }
 
     class SkeetVisionRenderFeaturePass : ScriptableRenderPass
@@ -58,16 +56,34 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
 
         // This class stores the data needed by the RenderGraph pass.
         // It is passed as a parameter to the delegate function that executes the RenderGraph pass.
-        private class PassData
+        private class MaskPassData
         {
             public RendererListHandle objectsToDraw;
         }
 
+        private class CompositePassData
+        {
+            public Material compositeMaterial;
+            public TextureHandle maskHandle;
+        }
+
         // This static method is passed as the RenderFunc delegate to the RenderGraph render pass.
         // It is used to execute draw commands.
-        static void ExecutePass(PassData data, RasterGraphContext context)
+        static void ExecutePass(MaskPassData data, RasterGraphContext context)
         {
             context.cmd.DrawRendererList(data.objectsToDraw);
+        }
+
+        // Pass to apply the comp texture to the whole screen
+        static void ExecuteCompositePass(CompositePassData data, RasterGraphContext context)
+        {
+            Blitter.BlitTexture(
+                context.cmd,
+                data.maskHandle,
+                new Vector4(1, 1, 0, 0),
+                data.compositeMaterial,
+                0
+            );
         }
 
         // RecordRenderGraph is where the RenderGraph handle can be accessed, through which render passes can be added to the graph.
@@ -95,7 +111,7 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
             TextureHandle skeetMaskHandle = renderGraph.CreateTexture(maskDesc);
             
             // This adds a raster render pass to the graph, specifying the name and the data type that will be passed to the ExecutePass function.
-            using (var builder = renderGraph.AddRasterRenderPass<PassData>(passName, out var passData))
+            using (var builder = renderGraph.AddRasterRenderPass<MaskPassData>(passName, out var passData))
             {
                 
                 // Setup pass inputs and outputs through the builder interface.
@@ -164,17 +180,31 @@ public class SkeetVisionRenderFeature : ScriptableRendererFeature
                 builder.UseRendererList(passData.objectsToDraw);
 
                 // Assigns the ExecutePass function to the render pass delegate. This will be called by the render graph when executing the pass.
-                builder.SetRenderFunc((PassData data, RasterGraphContext context) => ExecutePass(data, context));
+                builder.SetRenderFunc((MaskPassData data, RasterGraphContext context) => ExecutePass(data, context));
             }
 
-            // Debug: copy the mask onto the camera image.
-            renderGraph.AddBlitPass(
-                skeetMaskHandle,                 // Source: our black-and-white mask
-                resourceData.activeColorTexture,  // Destination: the camera image
-                Vector2.one,                     // Keep the original scale
-                Vector2.zero,                    // Don't offset the image
-                passName: "Show Skeet Vision Mask"
-            );
+
+            // Composite pass
+            using (var builder = renderGraph.AddRasterRenderPass<CompositePassData>(passName, out var passData))
+            {
+                passData.compositeMaterial = settings.skeetVisionCompositeMaterial;
+                passData.maskHandle = skeetMaskHandle;
+
+                builder.UseTexture(passData.maskHandle, AccessFlags.Read);
+
+                builder.UseGlobalTexture(
+                    Shader.PropertyToID("_SkeetVisionMask"),
+                    AccessFlags.Read
+                );
+
+                builder.SetRenderAttachment(
+                    resourceData.activeColorTexture,
+                    0,
+                    AccessFlags.Write
+                );
+
+                builder.SetRenderFunc((CompositePassData data, RasterGraphContext context) => ExecuteCompositePass(data, context));
+            }
         }
     }
 }

@@ -18,6 +18,7 @@ MonoBehaviour:
       serializedVersion: 2
       m_Bits: 512
     maskMaterial: {fileID: 2100000, guid: 39a5ac620ec314593aff75abf1d121d2, type: 2}
+    skeetVisionCompositeMaterial: {fileID: 2100000, guid: 6526bdb12870e42a5827f914c8e568b5, type: 2}
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
