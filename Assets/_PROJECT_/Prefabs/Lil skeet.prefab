@@ -781,7 +781,8 @@ GameObject:
   - component: {fileID: 7357115688847892286}
   - component: {fileID: 4477997949502222956}
   - component: {fileID: 3178624254575077240}
-  - component: {fileID: 8574409627027054446}
+  - component: {fileID: 2963644298672112138}
+  - component: {fileID: 5475135314237222409}
   m_Layer: 8
   m_Name: Lil skeet
   m_TagString: Player
@@ -1067,7 +1068,28 @@ MonoBehaviour:
   _audioSource: {fileID: -7205603177102129630}
   _biteClip: {fileID: 8300000, guid: 6d954cb5be805bc4198646e9bdeb6801, type: 3}
   _doorClip: {fileID: 8300000, guid: 36bfa061a6b82d44d8fd4da280d0bb8f, type: 3}
---- !u!95 &8574409627027054446
+--- !u!114 &2963644298672112138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3789315389885475348}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa286c4e8721c452fa18599f38c8ba1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SkeetAnimationController
+  animator: {fileID: 5475135314237222409}
+  playerCollider: {fileID: 6146198625089603682}
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  groundDistance: 0.7
+  cutscene: {fileID: 0}
+  playerRigidbody: {fileID: 8874001162411129161}
+  moveThreshold: 0.1
+--- !u!95 &5475135314237222409
 Animator:
   serializedVersion: 7
   m_ObjectHideFlags: 0
@@ -1077,7 +1099,7 @@ Animator:
   m_GameObject: {fileID: 3789315389885475348}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 0f1d0976d2b894c02970bc639f02c6d1, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -1536,9 +1558,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5643156621654914464}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.6141228, y: 0.36789685, z: 0.35205933, w: 0.6029588}
-  m_LocalPosition: {x: 0.0119999945, y: 0.07748985, z: -1.05737}
-  m_LocalScale: {x: 0.25, y: 0.5, z: 0}
+  m_LocalRotation: {x: 0.61412287, y: 0.3678969, z: 0.35205936, w: 0.6029588}
+  m_LocalPosition: {x: 0.012000024, y: 0.07748979, z: -1.05737}
+  m_LocalScale: {x: 0.24999997, y: 0.49999994, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2394249087720485324}

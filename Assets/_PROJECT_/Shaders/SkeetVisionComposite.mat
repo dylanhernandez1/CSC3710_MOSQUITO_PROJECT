@@ -42,7 +42,7 @@ Material:
     - _FogDensity: 0.94
     - _HighlightEdgeStrength: 0.36
     - _HighlightEdgeWidth: 8.4
-    - _Intensity: 1
+    - _Intensity: 0
     - _NormalTintBound: 1
     - _NormalTintFogFalloff: 86.9
     - _NormalTintFogStart: 8

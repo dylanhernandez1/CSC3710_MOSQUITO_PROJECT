@@ -9934,7 +9934,7 @@ GameObject:
   - component: {fileID: 581331651}
   - component: {fileID: 581331650}
   - component: {fileID: 581331649}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24008,7 +24008,7 @@ GameObject:
   - component: {fileID: 1884113720}
   - component: {fileID: 1884113719}
   - component: {fileID: 1884113718}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26228,7 +26228,7 @@ GameObject:
   - component: {fileID: 6548372618861770716}
   - component: {fileID: 1892557469751083379}
   - component: {fileID: 2247951932906194424}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: BreakableFlask (fake)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26246,6 +26246,10 @@ PrefabInstance:
     - target: {fileID: 3075487787991175639, guid: 9c07bdd729e4b984da7d09a36eb95d12, type: 3}
       propertyPath: m_Name
       value: LabRoom 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5529916624858312566, guid: 9c07bdd729e4b984da7d09a36eb95d12, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 5642962724220803004, guid: 9c07bdd729e4b984da7d09a36eb95d12, type: 3}
       propertyPath: m_LocalScale.x

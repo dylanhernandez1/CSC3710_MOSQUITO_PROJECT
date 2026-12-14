@@ -21976,7 +21976,7 @@ GameObject:
   - component: {fileID: 389234138}
   - component: {fileID: 389234137}
   - component: {fileID: 389234136}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Ground (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23007,6 +23007,10 @@ PrefabInstance:
     - target: {fileID: 1407222081309896610, guid: d7e5bc90912b3fc4ea2cca57811e59f0, type: 3}
       propertyPath: m_Name
       value: table_1_Long
+      objectReference: {fileID: 0}
+    - target: {fileID: 1407222081309896610, guid: d7e5bc90912b3fc4ea2cca57811e59f0, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 3667361826476818639, guid: d7e5bc90912b3fc4ea2cca57811e59f0, type: 3}
       propertyPath: m_LocalScale.x
@@ -27397,6 +27401,10 @@ PrefabInstance:
     - target: {fileID: 7139417653591120450, guid: 16787142c6586874283425bcc5be29ef, type: 3}
       propertyPath: m_Name
       value: refrigerator_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7139417653591120450, guid: 16787142c6586874283425bcc5be29ef, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7202101694271153362, guid: 16787142c6586874283425bcc5be29ef, type: 3}
       propertyPath: m_LocalScale.x
@@ -32224,7 +32232,7 @@ GameObject:
   - component: {fileID: 572541700}
   - component: {fileID: 572541699}
   - component: {fileID: 572541698}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -69753,7 +69761,7 @@ GameObject:
   - component: {fileID: 1212804863}
   - component: {fileID: 1212804862}
   - component: {fileID: 1212804861}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Ground (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73913,7 +73921,7 @@ GameObject:
   - component: {fileID: 1280397491}
   - component: {fileID: 1280397490}
   - component: {fileID: 1280397489}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -85107,7 +85115,7 @@ GameObject:
   - component: {fileID: 1484310225}
   - component: {fileID: 1484310224}
   - component: {fileID: 1484310223}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -106047,7 +106055,7 @@ GameObject:
   - component: {fileID: 1816757028}
   - component: {fileID: 1816757027}
   - component: {fileID: 1816757026}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Ground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -107823,6 +107831,10 @@ PrefabInstance:
     - target: {fileID: 1407222081309896610, guid: d7e5bc90912b3fc4ea2cca57811e59f0, type: 3}
       propertyPath: m_Name
       value: table_1_Long (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1407222081309896610, guid: d7e5bc90912b3fc4ea2cca57811e59f0, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 3667361826476818639, guid: d7e5bc90912b3fc4ea2cca57811e59f0, type: 3}
       propertyPath: m_LocalScale.x
@@ -111956,7 +111968,7 @@ GameObject:
   - component: {fileID: 1930470088}
   - component: {fileID: 1930470087}
   - component: {fileID: 1930470086}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
