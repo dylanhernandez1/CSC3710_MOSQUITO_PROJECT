@@ -54,6 +54,16 @@ public class PlayerManager : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Human"))
         {
+            // prevent compound material affecting human 
+            if (_cond == "heatmaterial" ||
+                _cond == "coolmaterial" ||
+                _cond == "mixinggel" ||
+                _cond == "thermalcompound" ||
+                _cond == "heated")
+            {
+                return;
+            }
+
             Debug.Log(
                 "Hit Human. Condition: " + _cond +
                 " | Is Bindable: " + _isBindable
@@ -166,7 +176,17 @@ public class PlayerManager : MonoBehaviour
             return;
         }
 
-        SetCondition(_nearbyPuddle.GetCondition());
+        string absorbedCondition = _nearbyPuddle.GetCondition();
+
+        if ((_cond == "heatmaterial" && absorbedCondition == "mixinggel") ||
+            (_cond == "mixinggel" && absorbedCondition == "heatmaterial"))
+        {
+            SetCondition("thermalcompound");
+        }
+        else
+        {
+            SetCondition(absorbedCondition);
+        }
 
         _isBindable = _nearbyPuddle.isPheromone;
 
