@@ -33,6 +33,8 @@ public class HandAttack : MonoBehaviour
     [Header("Local State")]
     private bool _isAttacking = false;
 
+    [SerializeField] private float _torsoOffset;
+
     private void Awake()
     {
         if (player == null)
@@ -90,7 +92,7 @@ public class HandAttack : MonoBehaviour
 
         // Calculate torso rotation
         // y = 7.5 is around about the center of the human
-        float bendPercent = (7.5f - Mathf.Clamp(slapTargetPosition.y, 0, 7.5f)) / 7.5f;
+        float bendPercent = (7.5f - Mathf.Clamp(slapTargetPosition.y - transform.position.y + _torsoOffset, 0, 7.5f)) / 7.5f;
         float desiredTorsoXRot = bendPercent * 90;
         float startingTorsoXRot = _torsoRotationTarget.localRotation.x;
 

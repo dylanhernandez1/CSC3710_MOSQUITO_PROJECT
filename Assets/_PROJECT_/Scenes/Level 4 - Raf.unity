@@ -3865,6 +3865,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 827295812274861473, guid: 4c68e3f58978cf04b8140d001dfdc260, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 4825685418855503791, guid: 4c68e3f58978cf04b8140d001dfdc260, type: 3}
       propertyPath: m_Name
       value: wine_1
@@ -10651,48 +10655,19 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 2700388682413669382, guid: 3bc014c1b2c8a474ca9959573680f5e2, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3262448192132906356, guid: 3bc014c1b2c8a474ca9959573680f5e2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 190365701}
-    - targetCorrespondingSourceObject: {fileID: 2700388682413669382, guid: 3bc014c1b2c8a474ca9959573680f5e2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 190365700}
   m_SourcePrefab: {fileID: 100100000, guid: 3bc014c1b2c8a474ca9959573680f5e2, type: 3}
---- !u!1 &190365698 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2700388682413669382, guid: 3bc014c1b2c8a474ca9959573680f5e2, type: 3}
-  m_PrefabInstance: {fileID: 190365697}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &190365699 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3262448192132906356, guid: 3bc014c1b2c8a474ca9959573680f5e2, type: 3}
   m_PrefabInstance: {fileID: 190365697}
   m_PrefabAsset: {fileID: 0}
---- !u!64 &190365700
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 190365698}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4977734895177463390, guid: f33bca393e4a2bc45958b25a541c3e80, type: 3}
 --- !u!64 &190365701
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -11349,11 +11324,11 @@ PrefabInstance:
     - target: {fileID: 1811178431488056208, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 3884bf231f7f16340aebe1e78399228c, type: 2}
+      objectReference: {fileID: 2100000, guid: fbcdd06f8fd9c482ea843bbede009926, type: 2}
     - target: {fileID: 1811178431488056208, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       propertyPath: 'm_Materials.Array.data[2]'
       value: 
-      objectReference: {fileID: 2100000, guid: 3884bf231f7f16340aebe1e78399228c, type: 2}
+      objectReference: {fileID: 2100000, guid: fbcdd06f8fd9c482ea843bbede009926, type: 2}
     - target: {fileID: 2968227417928533282, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       propertyPath: _events.Array.size
       value: 3
@@ -11422,6 +11397,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Human(R2-Blocker) (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 4937444818631151737, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
+      propertyPath: _level4human
+      value: 
+      objectReference: {fileID: 1044840948}
     - target: {fileID: 4937444818631151737, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       propertyPath: _level4splat
       value: 
@@ -24688,6 +24667,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2177198961374518779, guid: 1836ec5a4a9706d42b8941d84940196f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -31092,6 +31075,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 3884bf231f7f16340aebe1e78399228c, type: 2}
+    - target: {fileID: 1811178431488056208, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
+      propertyPath: 'm_Materials.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3884bf231f7f16340aebe1e78399228c, type: 2}
     - target: {fileID: 2968227417928533282, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       propertyPath: _events.Array.size
       value: 3
@@ -31732,7 +31719,7 @@ PrefabInstance:
     - target: {fileID: 2448151569802789549, guid: cbb3159864b0a1348ab992ae9813d64d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 5a73adb5035a8304dad188cbbd263cd5, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 4661188770769472284, guid: cbb3159864b0a1348ab992ae9813d64d, type: 3}
       propertyPath: m_Name
       value: Glass_Lab_test_tube with liquid (3)
@@ -35531,48 +35518,19 @@ PrefabInstance:
       value: 90.536
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 2700388682413669382, guid: 3bc014c1b2c8a474ca9959573680f5e2, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3262448192132906356, guid: 3bc014c1b2c8a474ca9959573680f5e2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 636432478}
-    - targetCorrespondingSourceObject: {fileID: 2700388682413669382, guid: 3bc014c1b2c8a474ca9959573680f5e2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 636432477}
   m_SourcePrefab: {fileID: 100100000, guid: 3bc014c1b2c8a474ca9959573680f5e2, type: 3}
---- !u!1 &636432475 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2700388682413669382, guid: 3bc014c1b2c8a474ca9959573680f5e2, type: 3}
-  m_PrefabInstance: {fileID: 636432474}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &636432476 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3262448192132906356, guid: 3bc014c1b2c8a474ca9959573680f5e2, type: 3}
   m_PrefabInstance: {fileID: 636432474}
   m_PrefabAsset: {fileID: 0}
---- !u!64 &636432477
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 636432475}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4977734895177463390, guid: f33bca393e4a2bc45958b25a541c3e80, type: 3}
 --- !u!64 &636432478
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -38179,6 +38137,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -77.871
       objectReference: {fileID: 0}
+    - target: {fileID: 2177198961374518779, guid: 1836ec5a4a9706d42b8941d84940196f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -38440,7 +38402,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TaskStation
   _startTrigger: StartDance1
   _endTrigger: 
-  _taskTime: 15
+  _taskTime: 5
   _location: {fileID: 2047446095}
   _sprite: 0
 --- !u!65 &703023510
@@ -58895,6 +58857,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5468512139057648038, guid: cbb3159864b0a1348ab992ae9813d64d, type: 3}
   m_PrefabInstance: {fileID: 1090740666}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1044840948 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8167893811601762873, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
+  m_PrefabInstance: {fileID: 544079761}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1045226585
 GameObject:
   m_ObjectHideFlags: 0
@@ -61359,6 +61326,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1552322331}
     m_Modifications:
+    - target: {fileID: 2448151569802789549, guid: cbb3159864b0a1348ab992ae9813d64d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 4661188770769472284, guid: cbb3159864b0a1348ab992ae9813d64d, type: 3}
       propertyPath: m_Name
       value: Glass_Lab_test_tube with liquid
@@ -69894,6 +69865,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1172664458}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1213511314 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8482147909517439867, guid: 82efbd6f209a6ab4c8e561fcd37a4810, type: 3}
+  m_PrefabInstance: {fileID: 1877950888}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1215768785
 GameObject:
   m_ObjectHideFlags: 0
@@ -72913,6 +72889,11 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1268109151}
   m_Mesh: {fileID: -4979000582046952880, guid: 99c079541e57ab042b54c9607050eb24, type: 3}
+--- !u!1 &1270704167 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8167893811601762873, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
+  m_PrefabInstance: {fileID: 207287994}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1272659453
 GameObject:
   m_ObjectHideFlags: 0
@@ -75992,6 +75973,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -21.817
       objectReference: {fileID: 0}
+    - target: {fileID: 2702568098253026373, guid: 918ab1cc294e8e44f95de9fa25101725, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 3281190642851311753, guid: 918ab1cc294e8e44f95de9fa25101725, type: 3}
       propertyPath: m_Name
       value: wine_2
@@ -93705,6 +93690,11 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -560160045621472072, guid: cb217207524f1dc4aaca134ff32f7cd5, type: 3}
+--- !u!1 &1602390800 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4661188770769472284, guid: cbb3159864b0a1348ab992ae9813d64d, type: 3}
+  m_PrefabInstance: {fileID: 1680148198}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1609013308
 GameObject:
   m_ObjectHideFlags: 0
@@ -94192,6 +94182,7 @@ GameObject:
   - component: {fileID: 1617630928}
   - component: {fileID: 1617630927}
   - component: {fileID: 1617630926}
+  - component: {fileID: 1617630929}
   m_Layer: 0
   m_Name: Station3
   m_TagString: TaskStation
@@ -94213,7 +94204,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TaskStation
   _startTrigger: StartFrustrated
   _endTrigger: 
-  _taskTime: 15
+  _taskTime: 20
   _location: {fileID: 722075578}
   _sprite: 13
 --- !u!65 &1617630927
@@ -94254,6 +94245,21 @@ Transform:
   - {fileID: 722075578}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1617630929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1617630925}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 126fef9d08091a544bb08c835cd99e36, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Level4OnTouch
+  _handheldBottle: {fileID: 1213511314}
+  _stationBottle: {fileID: 1602390800}
+  _human: {fileID: 1270704167}
 --- !u!1 &1617813954
 GameObject:
   m_ObjectHideFlags: 0
@@ -109417,6 +109423,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Erlenmeyer_flask with water
       objectReference: {fileID: 0}
+    - target: {fileID: 8482147909517439867, guid: 82efbd6f209a6ab4c8e561fcd37a4810, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 9150597809499253185, guid: 82efbd6f209a6ab4c8e561fcd37a4810, type: 3}
       propertyPath: m_LocalScale.x
       value: 10.110383
@@ -117606,6 +117616,98 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2022502044}
   m_Mesh: {fileID: -4979000582046952880, guid: 99c079541e57ab042b54c9607050eb24, type: 3}
+--- !u!1 &2023104076
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2023104078}
+  - component: {fileID: 2023104077}
+  m_Layer: 0
+  m_Name: CationTape
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!212 &2023104077
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2023104076}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 1
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: a8fa611dd154f0b4b9831c60a4cd71cd, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 16, y: 9}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!4 &2023104078
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2023104076}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: -22.721622, y: -1, z: 94.5}
+  m_LocalScale: {x: 1.1615, y: 0.5221, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
 --- !u!1 &2023923418
 GameObject:
   m_ObjectHideFlags: 0
@@ -146110,6 +146212,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1120554914}
     m_Modifications:
+    - target: {fileID: 2448151569802789549, guid: cbb3159864b0a1348ab992ae9813d64d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 4661188770769472284, guid: cbb3159864b0a1348ab992ae9813d64d, type: 3}
       propertyPath: m_Name
       value: Glass_Lab_test_tube with liquid
@@ -161946,3 +162052,4 @@ SceneRoots:
   - {fileID: 55821279}
   - {fileID: 1502674437}
   - {fileID: 139083032}
+  - {fileID: 2023104078}

@@ -129,7 +129,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 446466943384662286, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       propertyPath: m_StoppingDistance
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 485991629648901640, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       propertyPath: station
@@ -251,6 +251,10 @@ PrefabInstance:
       propertyPath: attackRange
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 3263783266981208304, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
+      propertyPath: fieldOfView
+      value: 45
+      objectReference: {fileID: 0}
     - target: {fileID: 4845352404640122108, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       propertyPath: m_Name
       value: Human
@@ -263,6 +267,10 @@ PrefabInstance:
       propertyPath: handHitbox
       value: 
       objectReference: {fileID: 968711819}
+    - target: {fileID: 8167893811601762873, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 8313270449470069688, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4278190080
@@ -838,7 +846,7 @@ PrefabInstance:
     - target: {fileID: 2769693314284337993, guid: 255b4818040390b40b67510d8b7d9c52, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f0b14429903354e64a55fa651f9244bf, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 3901456180654817318, guid: 255b4818040390b40b67510d8b7d9c52, type: 3}
       propertyPath: m_LocalScale.x
       value: 20
@@ -995,7 +1003,7 @@ PrefabInstance:
     - target: {fileID: 2613064031433067287, guid: ff25b715f02cfd947b8608c3d7de53c9, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: d987ec024d9a90d4c8deb0ba94e48b99, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 2665425264791472026, guid: ff25b715f02cfd947b8608c3d7de53c9, type: 3}
       propertyPath: m_LocalScale.x
       value: 20
@@ -2181,7 +2189,7 @@ PrefabInstance:
     - target: {fileID: 2613064031433067287, guid: ff25b715f02cfd947b8608c3d7de53c9, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 5c4854f1dd0cbe84a92d1ba0e1baffc6, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 2665425264791472026, guid: ff25b715f02cfd947b8608c3d7de53c9, type: 3}
       propertyPath: m_LocalScale.x
       value: 15
@@ -3331,7 +3339,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2be907cbe8303d04facc0274e3b5294d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TaskStation
-  _startTrigger: Walk
+  _startTrigger: StartDance3
   _endTrigger: 
   _taskTime: 3
   _location: {fileID: 271140135}
@@ -3581,7 +3589,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2be907cbe8303d04facc0274e3b5294d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TaskStation
-  _startTrigger: Walk
+  _startTrigger: StartDance4
   _endTrigger: 
   _taskTime: 3
   _location: {fileID: 1720350034}
@@ -3601,7 +3609,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -3825,7 +3833,7 @@ PrefabInstance:
     - target: {fileID: 7977661532143375022, guid: 82efbd6f209a6ab4c8e561fcd37a4810, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: fbcdd06f8fd9c482ea843bbede009926, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 8482147909517439867, guid: 82efbd6f209a6ab4c8e561fcd37a4810, type: 3}
       propertyPath: m_Name
       value: Erlenmeyer_flask with water
@@ -4108,7 +4116,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2be907cbe8303d04facc0274e3b5294d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TaskStation
-  _startTrigger: Walk
+  _startTrigger: StartDance3
   _endTrigger: 
   _taskTime: 3
   _location: {fileID: 1614356031}
@@ -4600,6 +4608,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2057095900}
     m_Modifications:
+    - target: {fileID: 2448151569802789549, guid: cbb3159864b0a1348ab992ae9813d64d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 4661188770769472284, guid: cbb3159864b0a1348ab992ae9813d64d, type: 3}
       propertyPath: m_Name
       value: Glass_Lab_test_tube with liquid
@@ -5386,7 +5398,7 @@ PrefabInstance:
     - target: {fileID: 8986260970992293259, guid: 828ad3f10ce3c7444b8f53141cc495e6, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: fbcdd06f8fd9c482ea843bbede009926, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

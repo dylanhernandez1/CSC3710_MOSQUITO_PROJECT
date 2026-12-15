@@ -27611,6 +27611,10 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 138648926}
+    - target: {fileID: 8167893811601762873, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 8313270449470069688, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       propertyPath: m_text
       value: <sprite=8>

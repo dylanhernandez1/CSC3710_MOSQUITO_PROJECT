@@ -367,7 +367,7 @@ PrefabInstance:
     - target: {fileID: 2667575969185736910, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: d987ec024d9a90d4c8deb0ba94e48b99, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 4441368003238530821, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: m_Name
       value: BreakableFlask (9)
@@ -2068,7 +2068,7 @@ PrefabInstance:
     - target: {fileID: 2667575969185736910, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 5a73adb5035a8304dad188cbbd263cd5, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 4441368003238530821, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: m_Name
       value: BreakableFlask (3)
@@ -11409,7 +11409,7 @@ PrefabInstance:
     - target: {fileID: 2667575969185736910, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: d987ec024d9a90d4c8deb0ba94e48b99, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 4441368003238530821, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: m_Name
       value: BreakableFlask (7)
@@ -12133,7 +12133,7 @@ GameObject:
   - component: {fileID: 1030587843}
   - component: {fileID: 1030587842}
   - component: {fileID: 1030587841}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: beaker-note
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17713,7 +17713,7 @@ PrefabInstance:
     - target: {fileID: 2667575969185736910, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: d987ec024d9a90d4c8deb0ba94e48b99, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 4441368003238530821, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: m_Name
       value: BreakableFlask (6)
@@ -22307,7 +22307,7 @@ GameObject:
   - component: {fileID: 1695416651}
   - component: {fileID: 1695416650}
   - component: {fileID: 1695416649}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: beaker-note (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23260,7 +23260,7 @@ PrefabInstance:
     - target: {fileID: 2667575969185736910, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 5a73adb5035a8304dad188cbbd263cd5, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 4441368003238530821, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: m_Name
       value: BreakableFlask (2)
@@ -23330,7 +23330,7 @@ PrefabInstance:
     - target: {fileID: 2667575969185736910, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: d987ec024d9a90d4c8deb0ba94e48b99, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 4441368003238530821, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: m_Name
       value: BreakableFlask (8)
@@ -24167,7 +24167,7 @@ PrefabInstance:
     - target: {fileID: 2667575969185736910, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 5a73adb5035a8304dad188cbbd263cd5, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 4441368003238530821, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: m_Name
       value: BreakableFlask (4)
@@ -24178,7 +24178,8 @@ PrefabInstance:
       objectReference: {fileID: 1330958960}
     m_RemovedComponents:
     - {fileID: 7348196902342425356, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 1428091289668248490, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
@@ -25641,7 +25642,7 @@ PrefabInstance:
     - target: {fileID: 2667575969185736910, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 5a73adb5035a8304dad188cbbd263cd5, type: 2}
+      objectReference: {fileID: 2100000, guid: 25fc39493e843404fa5a595107c934bf, type: 2}
     - target: {fileID: 4441368003238530821, guid: 840a7ad1f17937345a917088d2d4fd9d, type: 3}
       propertyPath: m_Name
       value: BreakableFlask (5)
