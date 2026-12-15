@@ -11,6 +11,7 @@ public class HumanManager : MonoBehaviour
     public ActionItemBehavior actionItemBehavior;
     
     [SerializeField] private GameObject _level4splat;
+    [SerializeField] private GameObject _level4human;
 
     void OnCollisionEnter(Collision collision)
     {
@@ -42,6 +43,7 @@ public class HumanManager : MonoBehaviour
                 continue;
 
             _level4splat.SetActive(true);
+            _level4human.layer = LayerMask.NameToLayer("SkeetVisionMask");
             return;
         }
     }
