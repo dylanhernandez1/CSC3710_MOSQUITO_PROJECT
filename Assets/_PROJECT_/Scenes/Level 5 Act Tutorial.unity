@@ -2300,6 +2300,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4937444818631151737, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
+      propertyPath: _level4human
+      value: 
+      objectReference: {fileID: 1657005386}
+    - target: {fileID: 4937444818631151737, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       propertyPath: _level4splat
       value: 
       objectReference: {fileID: 1999391779}
