@@ -26,5 +26,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_PROJECT_/Scenes/Level 4 - Raf.unity
     guid: f81e1e8e310544540bc047cd72dcd34d
+  - enabled: 1
+    path: Assets/_PROJECT_/Scenes/RocketLaunchCutscene.unity
+    guid: 107ad779847c1e841acdb36840ab4d26
+  - enabled: 1
+    path: Assets/_PROJECT_/Scenes/Level 6 - Spaceship.unity
+    guid: 54bebda1c1187b442be930e0c4eaa203
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
