@@ -15,6 +15,7 @@ public class ConditionAbilityUI : MonoBehaviour
     [SerializeField] private Sprite _emptyAbilitySprite;
     [SerializeField] private Sprite _spicyAbilitySprite;
     [SerializeField] private Sprite _sleepAbilitySprite;
+    [SerializeField] private Sprite _greenPheromoneSprite;
 
     [Header("Compound Sprites")]
     [SerializeField] private Sprite _heatMaterialSprite;
@@ -75,6 +76,11 @@ public class ConditionAbilityUI : MonoBehaviour
                 _abilityText.text = "Sleep";
                 break;
 
+            case "greenpheromone":
+                _abilityImage.sprite = _greenPheromoneSprite;
+                _abilityText.text = "Mind Control";
+                break;
+
             case "angry":
                 _abilityImage.sprite = _emptyAbilitySprite;
                 _abilityText.text = "Default";
@@ -84,7 +90,7 @@ public class ConditionAbilityUI : MonoBehaviour
                 _abilityImage.sprite = _emptyAbilitySprite;
                 _abilityText.text = "Default";
                 break;
-            
+
             case "heatmaterial":
                 _abilityText.text = "Heat Material";
                 _abilityImage.sprite = _heatMaterialSprite;
@@ -109,7 +115,7 @@ public class ConditionAbilityUI : MonoBehaviour
                 _abilityText.text = "Heated";
                 _abilityImage.sprite = _heatedSprite;
                 break;
-                    }
+        }
 
         _abilityImage.preserveAspect = true;
         _abilityImage.color = Color.white;

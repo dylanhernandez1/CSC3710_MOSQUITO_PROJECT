@@ -33,11 +33,11 @@ RectTransform:
   - {fileID: 1083220584416017144}
   m_Father: {fileID: 6494289686253726221}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: -835, y: -415}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 120, y: 120}
-  m_Pivot: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6702454881270993750
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -131,6 +131,12 @@ MonoBehaviour:
   _emptyAbilitySprite: {fileID: 21300000, guid: ca859168c14b8a349804beba14bc83b0, type: 3}
   _spicyAbilitySprite: {fileID: 21300000, guid: c2bfb7ebab1d85849997f6aeed692976, type: 3}
   _sleepAbilitySprite: {fileID: 21300000, guid: 65ab4f1777b84a64ea48e2837bff6311, type: 3}
+  _greenPheromoneSprite: {fileID: 21300000, guid: e73dd24049326584c9ff4cafd639cc65, type: 3}
+  _heatMaterialSprite: {fileID: 21300000, guid: e96f67c6dd67e440fa2d4da8362ee823, type: 3}
+  _coolMaterialSprite: {fileID: 21300000, guid: 93bcbb5af9c424a21b73bb919879b282, type: 3}
+  _mixingGelSprite: {fileID: 21300000, guid: 095be25a94d1e449eae9aaa8c89c652a, type: 3}
+  _ThermalCompoundSprite: {fileID: 21300000, guid: 88453ec8d7d0042da8db594454f67cc7, type: 3}
+  _heatedSprite: {fileID: 21300000, guid: 4d09227c0c5604c7fb75db7ef961d385, type: 3}
 --- !u!1 &7984989133733554400
 GameObject:
   m_ObjectHideFlags: 0
@@ -205,8 +211,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -223,8 +229,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
-  m_fontSizeBase: 28
+  m_fontSize: 29
+  m_fontSizeBase: 29
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -262,7 +268,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: -55.9169, y: 0, z: -53.57254, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0

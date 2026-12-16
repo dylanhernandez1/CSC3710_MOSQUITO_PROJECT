@@ -47,7 +47,7 @@ public class CannonManager : MonoBehaviour
         //DeathSwitch.OnDeathSwitch -= DeathSwitchOutcome;
     }
 
-    private void OnCannonFire()
+    public void OnCannonFire()
     {
         if (deathLevel == false)
         {
@@ -76,9 +76,9 @@ public class CannonManager : MonoBehaviour
         }
     }
 
-    private void SwitchOutcome()
-    {     
-    switch (numWires)
+    public void SwitchOutcome()
+    {
+        switch (numWires)
         {
             case 0:
                 numWires += 1;
@@ -112,6 +112,6 @@ public class CannonManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 }

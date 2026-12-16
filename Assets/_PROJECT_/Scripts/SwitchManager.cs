@@ -1,81 +1,125 @@
-using UnityEngine;
 using System;
-using Unity.VisualScripting;
 using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Events;
 
 public class SwitchManager : MonoBehaviour
 {
+    // Fields
+
     private float _rotation;
     private Transform _transform;
-
     private bool _isWaiting;
+
+    [Header("Default Switch Result")]
+    [SerializeField] private GameObject _thingTurningOff;
+
+    [Header("Allowed Switch Flippers")]
+    [SerializeField] private GameObject _switchFlipper;
+    [SerializeField]
+    private List<GameObject> _additionalSwitchFlippers =
+        new();
+
+    [Header("Additional Results")]
+    [SerializeField] private UnityEvent _onSwitchFlipped;
+
+    // Properties
+
+    private bool _hasBeenFlipped;
+
+    // Events / Delegates
 
     public static event Action OnSwitchFlipped;
 
-    [SerializeField] GameObject _thingTurningOff;
+    // Monobehaviour Methods (Awake, Start, Update, ...)
 
-    [SerializeField] GameObject _switchFlipper;
-
-
-    
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void Start()
     {
-        _transform = gameObject.GetComponent<Transform>();
+        _transform = transform;
         _rotation = _transform.rotation.z;
-
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
     }
 
     private void OnCollisionEnter(Collision collision)
     {
-        if (_isWaiting == false)
+        if (_isWaiting || !CanFlipSwitch(collision.collider))
         {
-            print(collision.gameObject.tag);
-            if (collision.gameObject.CompareTag("Untagged"))
-            {
-                SwitchFlip();
-
-            }
-            StartCoroutine(WaitAndRun());
+            return;
         }
+
+        SwitchFlip();
+        StartCoroutine(WaitAndRun());
     }
 
-    private void SwitchFlip()
+    // Public Methods
+
+    public void SwitchFlip()
     {
-        //OnSwitchFlipped.Invoke();
-        transform.Rotate(0, 0, 90);
+        if (_hasBeenFlipped)
+        {
+            return;
+        }
+
+        _hasBeenFlipped = true;
+
+        transform.Rotate(0f, 0f, 90f);
         _rotation = -_rotation;
-        if (_thingTurningOff.activeSelf)
+
+        if (_thingTurningOff != null)
         {
-            _thingTurningOff.SetActive(false);
-            
+            _thingTurningOff.SetActive(
+                !_thingTurningOff.activeSelf
+            );
         }
-        else
-        {
-            _thingTurningOff.SetActive(true);
-        }
-        
+
+        OnSwitchFlipped?.Invoke();
+        _onSwitchFlipped?.Invoke();
+
+        Debug.Log("Switch flipped: " + gameObject.name);
     }
 
-    IEnumerator WaitAndRun()
+    // Private Methods
+
+    private bool CanFlipSwitch(Collider possibleFlipper)
+    {
+        if (MatchesFlipper(_switchFlipper, possibleFlipper))
+        {
+            return true;
+        }
+
+        foreach (GameObject flipper in _additionalSwitchFlippers)
+        {
+            if (MatchesFlipper(flipper, possibleFlipper))
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    private bool MatchesFlipper(
+        GameObject allowedFlipper,
+        Collider possibleFlipper
+    )
+    {
+        if (allowedFlipper == null)
+        {
+            return false;
+        }
+
+        return possibleFlipper.gameObject == allowedFlipper ||
+               possibleFlipper.transform.IsChildOf(
+                   allowedFlipper.transform
+               );
+    }
+
+    private IEnumerator WaitAndRun()
     {
         _isWaiting = true;
-        Debug.Log("Condition met! Waiting for 2 seconds...");
 
-        // Pause here for 2 seconds
         yield return new WaitForSeconds(2f);
 
-        Debug.Log("2 seconds have passed! Running the rest of the code.");
         _isWaiting = false;
     }
 }
-
-
-    
-
