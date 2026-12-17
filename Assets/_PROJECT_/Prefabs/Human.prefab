@@ -1863,6 +1863,7 @@ MonoBehaviour:
   uIManager: {fileID: 1783782047284696353}
   actionItemBehavior: {fileID: 0}
   _level4splat: {fileID: 0}
+  _level4human: {fileID: 0}
 --- !u!114 &1783782047284696353
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2120,6 +2121,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HandAttack
   player: {fileID: 0}
   handHitbox: {fileID: 878101662565930126}
+  handHitbox2: {fileID: 8446268840417014250}
   _handTransform: {fileID: 4276720576716618495}
   _handTargetTransform: {fileID: 2121378089652146615}
   _slapStartPosTransform: {fileID: 1498564115987693229}
@@ -3362,7 +3364,7 @@ GameObject:
   - component: {fileID: 661939120875651121}
   m_Layer: 7
   m_Name: forearm.L
-  m_TagString: Untagged
+  m_TagString: HumanHand
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

@@ -1,5 +1,6 @@
 using System.Collections;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Animations.Rigging;
 
@@ -8,6 +9,7 @@ public class HandAttack : MonoBehaviour
     [Header("References")]
     [SerializeField] private Transform player;
     [SerializeField] private Collider handHitbox;
+    [SerializeField] private Collider handHitbox2;
     private Animator _animator;
     [SerializeField] private Transform _handTransform;
     [SerializeField] private Transform _handTargetTransform;
@@ -49,6 +51,8 @@ public class HandAttack : MonoBehaviour
 
         if (handHitbox != null) 
             handHitbox.enabled = false;
+        if (handHitbox2 != null)
+            handHitbox2.enabled = false;
 
         _uiMan = GetComponent<HumanUIManager>();
     }
@@ -64,6 +68,8 @@ public class HandAttack : MonoBehaviour
 
             if (handHitbox != null)
                 handHitbox.enabled = true;
+            if (handHitbox2 != null)
+                handHitbox2.enabled = true;
 
             // Begin a procedural attack 
             // OLD: _animator.SetTrigger("Attack");
@@ -78,6 +84,8 @@ public class HandAttack : MonoBehaviour
         _isAttacking = false;
 
         if (handHitbox != null)
+            handHitbox.enabled = false;
+        if (handHitbox2 != null)
             handHitbox.enabled = false;
     }
 

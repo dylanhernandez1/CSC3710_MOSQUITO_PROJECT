@@ -1052,6 +1052,7 @@ MonoBehaviour:
   brain: {fileID: 9172468467470383214}
   noclipScript: {fileID: 4452541911570831544}
   flight: {fileID: 7357115688847892286}
+  _controller: {fileID: 4452541911570831544}
   bloodPreFab: {fileID: 3497674227057355505, guid: 7c677db5cedb1014ab72380ec886a970, type: 3}
 --- !u!114 &3178624254575077240
 MonoBehaviour:
