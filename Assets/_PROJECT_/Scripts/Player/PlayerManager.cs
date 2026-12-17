@@ -25,6 +25,7 @@ public class PlayerManager : MonoBehaviour
     public string CurrentCondition => _cond;
     public string currentEffectActionBubble = "";
     public Color currentPheromoneColor;
+    private InputAction _clearCondition;
 
     // Events / Delegates
 
@@ -44,6 +45,7 @@ public class PlayerManager : MonoBehaviour
         }
 
         _interact = InputSystem.actions.FindAction("Interact");
+        _clearCondition = InputSystem.actions.FindAction("ClearCondition");
 
         SetAbsorbPromptVisible(false);
     }
@@ -55,6 +57,7 @@ public class PlayerManager : MonoBehaviour
         {
             _debounce -= Time.deltaTime;
         }
+        HandleClearConditionInput();
     }
 
     private void OnCollisionEnter(Collision collision)
@@ -75,7 +78,8 @@ public class PlayerManager : MonoBehaviour
             if (_debounce > 0)
             {
                 return;
-            } else
+            }
+            else
             {
                 _debounce = _debounceTime;
             }
@@ -231,5 +235,24 @@ public class PlayerManager : MonoBehaviour
         {
             _absorbPrompt.SetActive(isVisible);
         }
+    }
+
+    private void HandleClearConditionInput()
+    {
+        if (_clearCondition.WasPressedThisFrame())
+        {
+            ClearCurrentCondition();
+        }
+    }
+
+    public void ClearCurrentCondition()
+    {
+        _isBindable = false;
+        currentEffectActionBubble = "";
+        currentPheromoneColor = Color.white;
+
+        SetCondition("angry");
+
+        Debug.Log("Reset mosquito condition to angry.");
     }
 }

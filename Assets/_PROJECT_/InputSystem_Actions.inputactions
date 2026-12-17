@@ -135,6 +135,16 @@
                     "interactions": "",
                     "initialStateCheck": false,
                     "priority": 0
+                },
+                {
+                    "name": "ClearCondition",
+                    "type": "Button",
+                    "id": "c4ea1ad4-2f09-4cde-8e01-22eac739d300",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -586,6 +596,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "SkeetVision",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2774c427-76a5-469a-a585-9d7706f5e388",
+                    "path": "<Keyboard>/q",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "ClearCondition",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
