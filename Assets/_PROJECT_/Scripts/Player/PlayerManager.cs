@@ -30,6 +30,9 @@ public class PlayerManager : MonoBehaviour
 
     public event Action<string> OnConditionChanged;
 
+    private float _debounce = 0f;
+    private float _debounceTime = 0.5f;
+
     public void Awake()
     {
         // Singleton setup
@@ -48,10 +51,15 @@ public class PlayerManager : MonoBehaviour
     private void Update()
     {
         TryAbsorbPuddle();
+        if (_debounce > 0)
+        {
+            _debounce -= Time.deltaTime;
+        }
     }
 
     private void OnCollisionEnter(Collision collision)
     {
+        print("testing123");
         if (collision.gameObject.CompareTag("Human"))
         {
             // prevent compound material affecting human 
@@ -62,6 +70,14 @@ public class PlayerManager : MonoBehaviour
                 _cond == "heated")
             {
                 return;
+            }
+
+            if (_debounce > 0)
+            {
+                return;
+            } else
+            {
+                _debounce = _debounceTime;
             }
 
             Debug.Log(
