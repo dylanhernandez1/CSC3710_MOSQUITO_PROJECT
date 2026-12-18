@@ -1,6 +1,8 @@
 using System.Runtime.CompilerServices;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.SceneManagement;
+using UnityEngine.InputSystem;
 
 public class GameManager : MonoBehaviour
 {
@@ -9,6 +11,8 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject _hint1;
     [SerializeField] private float _hint1Time;
     [SerializeField] private float _fadeTime;
+
+    [SerializeField] private UnityEvent _huangsModeCall;
 
     private float _bootTime;
     void Awake()
@@ -36,6 +40,17 @@ public class GameManager : MonoBehaviour
             } else
             {
                 _hint1.SetActive(false);
+            }
+        }
+
+        if (Keyboard.current.hKey.wasPressedThisFrame)
+        {
+            if (_huangsModeCall != null)
+            {
+                _huangsModeCall?.Invoke();
+            } else
+            {
+                Debug.Log("HuangsMode is not set in the inspector for game manager!!");
             }
         }
     }
