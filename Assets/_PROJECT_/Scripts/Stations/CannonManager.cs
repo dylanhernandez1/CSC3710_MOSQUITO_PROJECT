@@ -25,6 +25,7 @@ public class CannonManager : MonoBehaviour
     [Header("Power Level Particles")]
     public ParticleSystem powerLevel1Particles;
     public ParticleSystem powerLevel2Particles;
+    public ParticleSystem powerLevel3Particles;
 
     private int numWires;
     private int powerLevel;
@@ -88,8 +89,13 @@ public class CannonManager : MonoBehaviour
             case 0:
                 numWires += 1;
                 _indicatorOne.material = onMaterial;
+                _indicatorTwo.material = onMaterial;
+                _indicatorThree.material = onMaterial;
+                _indicatorDeath.material = onMaterial;
                 powerLevel += 1;
                 powerLevel1Particles?.gameObject.SetActive(true);
+                powerLevel2Particles?.gameObject.SetActive(true);
+                powerLevel3Particles?.gameObject.SetActive(true);
                 break;
             case 1:
                 numWires += 1;
@@ -99,7 +105,6 @@ public class CannonManager : MonoBehaviour
                 numWires += 1;
                 _indicatorThree.material = onMaterial;
                 powerLevel += 1;
-                powerLevel2Particles?.gameObject.SetActive(true);
                 break;
             case 3:
                 numWires += 1;
