@@ -1,6 +1,7 @@
 using System;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class CannonManager : MonoBehaviour
 {
@@ -15,11 +16,15 @@ public class CannonManager : MonoBehaviour
     [SerializeField] MeshRenderer _indicatorThree;
     [SerializeField] MeshRenderer _indicatorDeath;
     [SerializeField] Transform gunTip;
-    public static Action CannonOneFired;
-    public static Action CannonTwoFired;
-    public static Action CannonThreeFired;
-    public static Action DeathCannonFired;
+    public static UnityAction CannonOneFired;
+    public static UnityAction CannonTwoFired;
+    public static UnityAction CannonThreeFired;
+    public static UnityAction DeathCannonFired;
     [SerializeField] Material onMaterial;
+
+    [Header("Power Level Particles")]
+    public ParticleSystem powerLevel1Particles;
+    public ParticleSystem powerLevel2Particles;
 
     private int numWires;
     private int powerLevel;
@@ -84,6 +89,7 @@ public class CannonManager : MonoBehaviour
                 numWires += 1;
                 _indicatorOne.material = onMaterial;
                 powerLevel += 1;
+                powerLevel1Particles?.gameObject.SetActive(true);
                 break;
             case 1:
                 numWires += 1;
@@ -93,6 +99,7 @@ public class CannonManager : MonoBehaviour
                 numWires += 1;
                 _indicatorThree.material = onMaterial;
                 powerLevel += 1;
+                powerLevel2Particles?.gameObject.SetActive(true);
                 break;
             case 3:
                 numWires += 1;
