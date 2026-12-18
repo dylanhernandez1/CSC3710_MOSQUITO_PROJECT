@@ -7,12 +7,10 @@ using UnityEngine.InputSystem;
 public class PlayerManager : MonoBehaviour
 {
     public static PlayerManager Instance;
-    // Fields
 
     [Header("References")]
     [SerializeField] private GameObject _bloodPreFab;
     [SerializeField] private GameObject _absorbPrompt;
-
 
     // Conditional from absorbed liquid puddles
     [SerializeField] private string _cond = "angry";
@@ -21,14 +19,12 @@ public class PlayerManager : MonoBehaviour
     private InputAction _interact;
     private Puddle _nearbyPuddle;
 
-
     public string CurrentCondition => _cond;
     public string currentEffectActionBubble = "";
     public Color currentPheromoneColor;
     private InputAction _clearCondition;
 
     // Events / Delegates
-
     public event Action<string> OnConditionChanged;
 
     private float _debounce = 0f;
@@ -53,19 +49,59 @@ public class PlayerManager : MonoBehaviour
     private void Update()
     {
         TryAbsorbPuddle();
+
         if (_debounce > 0)
         {
             _debounce -= Time.deltaTime;
         }
+
         HandleClearConditionInput();
     }
 
     private void OnCollisionEnter(Collision collision)
     {
         print("testing123");
+
+        // Boss fight logic
+        BossHealth boss =
+            collision.gameObject.GetComponentInParent<BossHealth>();
+
+        if (boss != null)
+        {
+            SkeetHealth health = GetComponent<SkeetHealth>();
+
+            // Prevent combat after either character is defeated
+            if ((health != null && health.isDefeated) || boss.isDefeated)
+                return;
+
+            // Start the boss attack independently of damage
+            BossAttack attack = boss.GetComponent<BossAttack>();
+
+            if (attack != null)
+                attack.StartFight();
+
+            if (_debounce > 0)
+                return;
+
+            _debounce = _debounceTime;
+
+            boss.TakeDamage(10f);
+
+            if (_bloodPreFab != null)
+            {
+                Instantiate(
+                    _bloodPreFab,
+                    GetComponent<Rigidbody>().transform
+                );
+            }
+
+            return;
+        }
+
+        // Normal human interaction
         if (collision.gameObject.CompareTag("Human"))
         {
-            // prevent compound material affecting human 
+            // Prevent compound material affecting human
             if (_cond == "heatmaterial" ||
                 _cond == "coolmaterial" ||
                 _cond == "mixinggel" ||
@@ -114,22 +150,31 @@ public class PlayerManager : MonoBehaviour
 
             return;
         }
+
         // New action item
         else if (collision.gameObject.CompareTag("ActionItem"))
         {
-            Debug.Log("Hir action item");
+            Debug.Log("Hit action item");
+
             if (!_isBindable)
             {
-                Debug.Log("Not carrying a bindable pheromone condition, cannot infuse item");
+                Debug.Log(
+                    "Not carrying a bindable pheromone condition, cannot infuse item"
+                );
+
                 return;
             }
 
-            ActionItem actionItem = collision.gameObject.GetComponent<ActionItem>();
+            ActionItem actionItem =
+                collision.gameObject.GetComponent<ActionItem>();
+
             actionItem.bindingColor = currentPheromoneColor;
 
-            //SetCondition(actionItem.currentEffect);
-            ActionItemBindingManager.Instance.SetBindingActionItem(actionItem, _cond);
+            ActionItemBindingManager.Instance.SetBindingActionItem(
+                actionItem, _cond
+            );
         }
+
         // Old puddle logic
         else if (collision.gameObject.TryGetComponent<Puddle>(out var puddle))
         {
@@ -173,7 +218,9 @@ public class PlayerManager : MonoBehaviour
 
         if (other.CompareTag("EscapePodTrigger"))
         {
-            SelfDestructManager.Instance.OnSelfDestruct(escapedInPods: true);
+            SelfDestructManager.Instance.OnSelfDestruct(
+                escapedInPods: true
+            );
         }
     }
 

@@ -252,5 +252,19 @@ public class PlayerController : MonoBehaviour
 
         isDashing = false; // Effectively reenable movement
     }
+
+    private void OnDisable()
+    {
+        StopAllCoroutines();
+
+        isDashing = false;
+        _moveInput = Vector2.zero;
+        _verticalInput = 0f;
+
+        _rigidbody.linearVelocity = Vector3.zero;
+        _rigidbody.angularVelocity = Vector3.zero;
+
+        _dashParts.Stop();
+    }
 }
 
