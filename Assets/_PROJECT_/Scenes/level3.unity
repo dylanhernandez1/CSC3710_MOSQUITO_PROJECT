@@ -5030,6 +5030,21 @@ MonoBehaviour:
   _hint1: {fileID: 1857779721}
   _hint1Time: 60
   _fadeTime: 5
+  _huangsModeCall:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 598520179}
+        m_TargetAssemblyTypeName: ElevatorDoors, Assembly-CSharp
+        m_MethodName: OpenDoors
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!4 &1388056890
 Transform:
   m_ObjectHideFlags: 0
