@@ -9,8 +9,6 @@ public class RocketLaunchCutscene : MonoBehaviour
 
     private bool _isLoadingScene;
 
-    // Public Methods
-
     public void LoadNextScene()
     {
         if (_isLoadingScene)

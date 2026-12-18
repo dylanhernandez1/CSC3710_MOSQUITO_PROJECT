@@ -9,9 +9,16 @@ public class FinalCutsceneManager : MonoBehaviour
     [SerializeField] private GameObject _theEndScreen;
 
     // Monobehaviour Methods (Awake, Start, Update, ...)
+    public bool ovverideShowSkeetEscape = false;
+    public GameObject skeetEscapeShuttle;
 
     private void Start()
     {
+        if (PlayerPrefs.GetInt("Escaped") == 1 || ovverideShowSkeetEscape)
+        {
+            skeetEscapeShuttle.SetActive(true);
+        }
+
         if (_theEndScreen != null)
         {
             _theEndScreen.SetActive(false);
