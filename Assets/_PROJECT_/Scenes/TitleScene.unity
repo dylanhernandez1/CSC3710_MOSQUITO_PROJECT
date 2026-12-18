@@ -147,7 +147,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 1
-  m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 1
   m_Range: 10
   m_SpotAngle: 30
@@ -881,8 +881,8 @@ ParticleSystem:
     startColor:
       serializedVersion: 2
       minMaxState: 2
-      minColor: {r: 0.70199996, g: 0.5936375, b: 0.40518117, a: 0.6862745}
-      maxColor: {r: 0.6067989, g: 0.8, b: 0.31372553, a: 0.44705883}
+      minColor: {r: 0.9137255, g: 0.48365748, b: 0, a: 0.6862745}
+      maxColor: {r: 0.9198113, g: 0.46522412, b: 0.03904858, a: 0.44705883}
       maxGradient:
         serializedVersion: 2
         key0: {r: 1, g: 1, b: 1, a: 1}
@@ -946,8 +946,8 @@ ParticleSystem:
     startSize:
       serializedVersion: 2
       minMaxState: 3
-      scalar: 0.3
-      minScalar: 0.1
+      scalar: 0.51
+      minScalar: 0.32
       maxCurve:
         serializedVersion: 2
         m_Curve:
@@ -5613,7 +5613,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0.5849056, g: 0.49146697, b: 0.33935562, a: 0}
+  m_BackGroundColor: {r: 0, g: 0.011662126, b: 1, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -5893,6 +5893,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a71ccf788f5c47268933dde4e9c65fc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  _hint1: {fileID: 0}
+  _hint1Time: 0
+  _fadeTime: 0
 --- !u!4 &1279374033
 Transform:
   m_ObjectHideFlags: 0
@@ -6016,7 +6019,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.77599996, g: 0.6562147, b: 0.44789258, a: 1}
+  m_Color: {r: 1, g: 0.4526977, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -6094,7 +6097,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.525, g: 0.44099995, b: 0.30099997, a: 1}
+  m_Color: {r: 0, g: 0.034508824, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -6577,7 +6580,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.77599996, g: 0.6562147, b: 0.44789258, a: 1}
+  m_Color: {r: 1, g: 0.45490196, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

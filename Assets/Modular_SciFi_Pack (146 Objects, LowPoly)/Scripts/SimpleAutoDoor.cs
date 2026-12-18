@@ -124,6 +124,7 @@ namespace ModularSciFiPack
             float e = Mathf.SmoothStep(0f, 1f, amount);
             for (int i = 0; i < leaves.Count; i++)
             {
+                if (leaves[i] == null) continue;
                 if (motion == Motion.Slide)
                 {
                     leaves[i].localPosition = closedPos[i] + slideDir[i] * e;
