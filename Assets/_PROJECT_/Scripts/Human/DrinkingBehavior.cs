@@ -54,8 +54,12 @@ public class DrinkingBehavior : MonoBehaviour
         {
             debounce = true;
             _animator.SetTrigger(trigger);
-            level2FakeVial.SetActive(false);
-            level2RealVial.SetActive(true);
+            if (level2FakeVial != null)
+                level2FakeVial.SetActive(false);
+
+            if (level2RealVial != null)
+                level2RealVial.SetActive(true);
+
             if (level2DrinkingPos != null)
             {
                 transform.position = level2DrinkingPos.position;
