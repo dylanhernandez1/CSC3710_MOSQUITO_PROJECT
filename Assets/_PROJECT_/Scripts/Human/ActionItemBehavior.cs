@@ -80,7 +80,7 @@ public class ActionItemBehavior : MonoBehaviour
         else
         {
             // Move to item logic
-            if (Vector3.Distance(transform.position, targetItem.transform.position) < distanceToPickUpItem)
+            if (Vector2.Distance(new Vector2(transform.position.x, transform.position.z), new Vector2(targetItem.transform.position.x, targetItem.transform.position.z)) < distanceToPickUpItem)
             {
                 // Stop this human
                 agent.isStopped = true;
@@ -121,6 +121,14 @@ public class ActionItemBehavior : MonoBehaviour
                 Debug.Log("Station Added");
             }
             
+        }
+
+        // Quit out of this human state if theres no stations
+        if (usableStations.Count == 0)
+        {
+            Debug.Log("No usable stations, returning to default state");
+            _manager.SetState("default");
+            return;
         }
 
         // Find the closest station using Linq List aggregation
