@@ -5666,6 +5666,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4518426638849506346, guid: 4447bff11d9e3a04eb0eedc9a8077a03, type: 3}
   m_PrefabInstance: {fileID: 54429712}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &56060669 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5445185847045210615, guid: bbfcce2ae3b474944a72ddca5613f6cf, type: 3}
+  m_PrefabInstance: {fileID: 3514367468559284890}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &60935880 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4283582640650645821, guid: 630182447612454449bb8c98d462a5db, type: 3}
@@ -8797,15 +8802,15 @@ RectTransform:
   m_GameObject: {fileID: 250767938}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.6999999, y: 1.6999999, z: 1.6999999}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 3.49, y: 3.49, z: 3.49}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1054169613}
   m_Father: {fileID: 839807719}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 2.09, y: 12.19}
+  m_AnchoredPosition: {x: -11.2, y: 11.8}
   m_SizeDelta: {x: 10, y: 10}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &250767940
@@ -47446,6 +47451,18 @@ PrefabInstance:
       value: 160
       objectReference: {fileID: 0}
     - target: {fileID: 6494289686253726221, guid: 388126583a4314a47976981141e1563c, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6494289686253726221, guid: 388126583a4314a47976981141e1563c, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6494289686253726221, guid: 388126583a4314a47976981141e1563c, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6494289686253726221, guid: 388126583a4314a47976981141e1563c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -57828,7 +57845,7 @@ RectTransform:
   m_LocalRotation: {x: 0, y: -1, z: 0, w: 0}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1054169613}
   m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
@@ -57868,8 +57885,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4278236674
+  m_fontColor: {r: 0.008342091, g: 0.7122642, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -65713,7 +65730,7 @@ PrefabInstance:
     - target: {fileID: 2968227417928533282, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       propertyPath: _events.Array.data[0].behavior.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 1931724191}
+      objectReference: {fileID: 0}
     - target: {fileID: 2968227417928533282, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       propertyPath: _events.Array.data[1].behavior.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -65958,9 +65975,6 @@ PrefabInstance:
       addedObject: {fileID: 1931724192}
     - targetCorrespondingSourceObject: {fileID: 4845352404640122108, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1931724191}
-    - targetCorrespondingSourceObject: {fileID: 4845352404640122108, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1931724205}
     - targetCorrespondingSourceObject: {fileID: 4845352404640122108, guid: 15bd501b833b34f48ad88fc2e386a5ad, type: 3}
       insertIndex: -1
@@ -65992,27 +66006,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a65fd077bc05774479b3e0b15d5b3366, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FollowBehavior
---- !u!114 &1931724191
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1931724188}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bf1f3f03b52c7d041b2624526fdacc01, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrinkingBehavior
-  drinkTime: 10
-  bottle: {fileID: 0}
-  trigger: StartDrinking
-  level2VendingMachine: {fileID: 0}
-  level2FakeVial: {fileID: 0}
-  level2RealVial: {fileID: 0}
-  level2DrinkingPos: {fileID: 0}
-  vendingTiltAmount: 3
-  vendingTiltSpeed: 4
 --- !u!114 &1931724192
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -67334,6 +67327,22 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5448396573455253803, guid: bbfcce2ae3b474944a72ddca5613f6cf, type: 3}
   m_PrefabInstance: {fileID: 3514367468559284890}
   m_PrefabAsset: {fileID: 0}
+--- !u!208 &2065417243
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 56060669}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 3.67, y: 0.73, z: 4.035}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0.58000004, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &2066881280
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -69768,6 +69777,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5445185846185807999, guid: bbfcce2ae3b474944a72ddca5613f6cf, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3514367468559284893}
+    - targetCorrespondingSourceObject: {fileID: 5445185847045210615, guid: bbfcce2ae3b474944a72ddca5613f6cf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2065417243}
   m_SourcePrefab: {fileID: 100100000, guid: bbfcce2ae3b474944a72ddca5613f6cf, type: 3}
 --- !u!114 &3514367468559284891 stripped
 MonoBehaviour:
