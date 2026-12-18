@@ -131,7 +131,7 @@ MonoBehaviour:
   _emptyAbilitySprite: {fileID: 21300000, guid: ca859168c14b8a349804beba14bc83b0, type: 3}
   _spicyAbilitySprite: {fileID: 21300000, guid: c2bfb7ebab1d85849997f6aeed692976, type: 3}
   _sleepAbilitySprite: {fileID: 21300000, guid: 65ab4f1777b84a64ea48e2837bff6311, type: 3}
-  _greenPheromoneSprite: {fileID: 21300000, guid: e73dd24049326584c9ff4cafd639cc65, type: 3}
+  _greenPheromoneSprite: {fileID: 21300000, guid: 98982d258c11645539c18cdf6a31b213, type: 3}
   _heatMaterialSprite: {fileID: 21300000, guid: e96f67c6dd67e440fa2d4da8362ee823, type: 3}
   _coolMaterialSprite: {fileID: 21300000, guid: 93bcbb5af9c424a21b73bb919879b282, type: 3}
   _mixingGelSprite: {fileID: 21300000, guid: 095be25a94d1e449eae9aaa8c89c652a, type: 3}

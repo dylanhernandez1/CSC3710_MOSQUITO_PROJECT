@@ -23,7 +23,6 @@ public class GameManager : MonoBehaviour
         else
         {
             Instance = this;
-            DontDestroyOnLoad(this);
         }
 
         _bootTime = Time.time;

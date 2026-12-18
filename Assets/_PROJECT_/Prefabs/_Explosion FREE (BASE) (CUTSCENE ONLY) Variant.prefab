@@ -9,6 +9,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 3204995838117612737, guid: d95e5c1d4b701b84aba5d2dbc0f2a698, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 1494bc6ce21ca4478966f91f0abf2eb1, type: 3}
+    - target: {fileID: 3204995838117612737, guid: d95e5c1d4b701b84aba5d2dbc0f2a698, type: 3}
       propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
       value: 0
       objectReference: {fileID: 0}
