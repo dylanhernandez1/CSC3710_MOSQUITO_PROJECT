@@ -24,6 +24,9 @@ public class DrinkingBehavior : MonoBehaviour
 
     private Transform _originalHumanLocation;
 
+    private Vector3 _originalPosition;
+    private Quaternion _originalRotation;
+
     private void Awake()
     {
         curTime = drinkTime;
@@ -34,6 +37,8 @@ public class DrinkingBehavior : MonoBehaviour
             vendingStartRotation = level2VendingMachine.transform.localRotation;
         }
         tiltSeed = Random.value * 100f;
+        _originalPosition = transform.position;
+        _originalRotation = transform.rotation;
     }
 
     // Update is called once per frame
@@ -62,13 +67,13 @@ public class DrinkingBehavior : MonoBehaviour
         {
             curTime = drinkTime;
             gameObject.GetComponent<BehaviorManager>().SetState("default");
-            level2VendingMachine.transform.localRotation = vendingStartRotation;
-            debounce = false;
             if (level2VendingMachine != null)
             {
-                transform.position = _originalHumanLocation.position;
-                transform.rotation = _originalHumanLocation.rotation;
+                level2VendingMachine.transform.localRotation = vendingStartRotation;
             }
+            debounce = false;
+            transform.position = _originalPosition;
+            transform.rotation = _originalRotation;
             Debug.Log("DRINKING RESET due to curtime");
         } else
         {
