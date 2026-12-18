@@ -41,5 +41,7 @@ public class FinalCutsceneManager : MonoBehaviour
         {
             _theEndScreen.SetActive(true);
         }
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
     }
 }

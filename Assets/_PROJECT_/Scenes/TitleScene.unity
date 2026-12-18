@@ -5779,12 +5779,17 @@ MonoBehaviour:
 
     - Dash: \t\t\tLeft Alt
 
+    - Skeet Vision: \t\tX
+
+    - Discard
+    Current Ability: Q
+
     <b>Injection</b>
 
-    - Pick up
-    injection \t\tTouch fluid splat
+    - Pick up injection \t\tE
 
-    - Inject\t\t\tBump into player '
+    -
+    Inject\t\t\tBump into player '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -5896,6 +5901,9 @@ MonoBehaviour:
   _hint1: {fileID: 0}
   _hint1Time: 0
   _fadeTime: 0
+  _huangsModeCall:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!4 &1279374033
 Transform:
   m_ObjectHideFlags: 0
