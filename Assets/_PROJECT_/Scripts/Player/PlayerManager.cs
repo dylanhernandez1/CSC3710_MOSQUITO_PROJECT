@@ -170,6 +170,11 @@ public class PlayerManager : MonoBehaviour
                 trigger.GetNextSceneName()
             );
         }
+
+        if (other.CompareTag("EscapePodTrigger"))
+        {
+            SelfDestructManager.Instance.OnSelfDestruct(escapedInPods: true);
+        }
     }
 
     // Public Methods

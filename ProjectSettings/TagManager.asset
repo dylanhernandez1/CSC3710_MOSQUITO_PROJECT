@@ -17,6 +17,7 @@ TagManager:
   - button f6
   - button f5
   - button f1
+  - EscapePodTrigger
   layers:
   - Default
   - TransparentFX
