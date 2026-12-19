@@ -1668,6 +1668,9 @@ MonoBehaviour:
   _hint1: {fileID: 0}
   _hint1Time: 0
   _fadeTime: 0
+  _huangsModeCall:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!4 &542539530
 Transform:
   m_ObjectHideFlags: 0
@@ -5567,6 +5570,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FinalCutsceneManager
   _rocket: {fileID: 1213794482}
   _theEndScreen: {fileID: 2067702461}
+  ovverideShowSkeetEscape: 0
   skeetEscapeShuttle: {fileID: 1219271574}
 --- !u!1 &2107594573
 GameObject:
