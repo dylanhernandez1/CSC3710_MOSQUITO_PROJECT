@@ -590,6 +590,17 @@
                 },
                 {
                     "name": "",
+                    "id": "50a6cc24-03ba-42fb-83a2-a4dd3fce3a88",
+                    "path": "<Gamepad>/rightTrigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Gamepad",
+                    "action": "Dash",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "4fcd3ba8-48d8-4b7d-80d0-d226c3114fda",
                     "path": "<Keyboard>/x",
                     "interactions": "",
@@ -601,11 +612,33 @@
                 },
                 {
                     "name": "",
+                    "id": "351b3a01-e323-4cf8-960a-349bec84fac0",
+                    "path": "<Gamepad>/leftTrigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Gamepad",
+                    "action": "SkeetVision",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "2774c427-76a5-469a-a585-9d7706f5e388",
                     "path": "<Keyboard>/q",
                     "interactions": "",
                     "processors": "",
                     "groups": ";Keyboard&Mouse",
+                    "action": "ClearCondition",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "da7ff016-2b95-4f41-b4e6-4b93cba60b60",
+                    "path": "<Gamepad>/buttonNorth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Gamepad",
                     "action": "ClearCondition",
                     "isComposite": false,
                     "isPartOfComposite": false

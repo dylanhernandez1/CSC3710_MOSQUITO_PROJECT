@@ -5772,24 +5772,32 @@ MonoBehaviour:
       m_Calls: []
   m_text: '<b>Movement</b>
 
-    - Horizontal Movement: \tWASD
-
-    - Vertical Movement:
-    \tShift/Space
-
-    - Dash: \t\t\tLeft Alt
-
-    - Skeet Vision: \t\tX
-
-    - Discard
-    Current Ability: Q
-
-    <b>Injection</b>
-
-    - Pick up injection \t\tE
+    - Horizontal Movement:<pos=430>WASD / Left Stick
 
     -
-    Inject\t\t\tBump into player '
+    Look Around:<pos=430>Mouse / Right Stick
+
+    - Fly Up:<pos=430>Space / A Button
+
+    -
+    Fly Down:<pos=430>Left Shift / B Button
+
+    - Dash:<pos=430>Left Alt / Right
+    Trigger
+
+    - Skeet Vision:<pos=430>X / Left Trigger
+
+    - Discard Current
+    Ability:<pos=430>Q / Y Button
+
+
+    <b>Injection and Interaction</b>
+
+    - Absorb
+    / Pick Up Injection:<pos=430>E / X Button
+
+    - Inject Human:<pos=430>Bump into
+    a Human while carrying an ability'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
