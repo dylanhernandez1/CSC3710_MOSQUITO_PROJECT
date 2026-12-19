@@ -8,6 +8,7 @@ public class ElevatorDoors : MonoBehaviour
     [Header("References")]
     [SerializeField] private Transform _doorLeft;
     [SerializeField] private Transform _doorRight;
+    [SerializeField] private LevelAudioController _levelAudio;
 
     [Header("Door Settings")]
     [SerializeField] private float _leftOpenDistance = 0.75f;
@@ -74,6 +75,11 @@ public class ElevatorDoors : MonoBehaviour
             rightOpenPosition,
             true
         );
+
+        if (_levelAudio != null)
+        {
+            _levelAudio.PlayElevatorMusic();
+        }
     }
 
     public void CloseDoors()

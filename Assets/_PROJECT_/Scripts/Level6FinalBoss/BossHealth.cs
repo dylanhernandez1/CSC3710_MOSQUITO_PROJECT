@@ -10,6 +10,7 @@ public class BossHealth : MonoBehaviour
 
     [Header("Death")]
     public UnityEvent onDefeated;
+    [SerializeField] private LevelAudioController _levelAudio;
 
     void Start()
     {
@@ -53,6 +54,7 @@ public class BossHealth : MonoBehaviour
         }
 
         onDefeated?.Invoke();
+        _levelAudio.StartSelfDestructAlarm();
 
         if (SelfDestructManager.Instance != null)
         {

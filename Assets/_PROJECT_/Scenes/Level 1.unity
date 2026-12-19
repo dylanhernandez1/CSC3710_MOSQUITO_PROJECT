@@ -9720,6 +9720,10 @@ PrefabInstance:
       propertyPath: _nextSceneName
       value: _PROJECT_/Scenes/Level 2 - Raf
       objectReference: {fileID: 0}
+    - target: {fileID: 6719070025641981760, guid: a26631d6c4fdb4f4bb0dd16260a79125, type: 3}
+      propertyPath: _levelAudio
+      value: 
+      objectReference: {fileID: 860464479}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11217,6 +11221,74 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2, y: 0.048831787, z: 2}
   m_Center: {x: 0, y: 0.024415893, z: -0.0000008940697}
+--- !u!1001 &860464478
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -77.62354
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1600.1234
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8049640536589983077, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_Name
+      value: Level Audio
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+--- !u!114 &860464479 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2841911858769912505, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+  m_PrefabInstance: {fileID: 860464478}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b589b0bc0026e2540a1fa969422ddaed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelAudioController
 --- !u!1001 &864615704
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -28061,3 +28133,4 @@ SceneRoots:
   - {fileID: 2111107828}
   - {fileID: 1308386951}
   - {fileID: 1764886991}
+  - {fileID: 860464478}

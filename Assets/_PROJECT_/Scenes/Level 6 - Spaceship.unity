@@ -9057,6 +9057,7 @@ MonoBehaviour:
   playerMovement: {fileID: 588700096}
   mainCamera: {fileID: 85903396}
   cutsceneCamera: {fileID: 2124491925}
+  _levelAudio: {fileID: 1050013354}
   bossHealthBar: {fileID: 1695138900}
   skeetHealthBar: {fileID: 1266759392}
 --- !u!1001 &283564759
@@ -41579,6 +41580,74 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6758116398138230651, guid: e0aaaca4ab97c5442b614665be22c5a4, type: 3}
   m_PrefabInstance: {fileID: 1048993663}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1050013353
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -77.62354
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1600.1234
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490944139044979943, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8049640536589983077, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+      propertyPath: m_Name
+      value: Level Audio
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+--- !u!114 &1050013354 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2841911858769912505, guid: 033fe67ce4207ff488c2061794fe161c, type: 3}
+  m_PrefabInstance: {fileID: 1050013353}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b589b0bc0026e2540a1fa969422ddaed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelAudioController
 --- !u!1 &1052360824
 GameObject:
   m_ObjectHideFlags: 0
@@ -45904,6 +45973,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ElevatorDoors
   _doorLeft: {fileID: 339813164}
   _doorRight: {fileID: 94369959}
+  _levelAudio: {fileID: 0}
   _leftOpenDistance: 1
   _rightOpenDistance: 1
   _moveDuration: 0.5
@@ -51272,6 +51342,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ElevatorDoors
   _doorLeft: {fileID: 1114296191}
   _doorRight: {fileID: 952781322}
+  _levelAudio: {fileID: 0}
   _leftOpenDistance: 1
   _rightOpenDistance: 1
   _moveDuration: 0.5
@@ -66339,6 +66410,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  _levelAudio: {fileID: 1050013354}
 --- !u!114 &1931724206
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -67520,6 +67592,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ElevatorDoors
   _doorLeft: {fileID: 214541089}
   _doorRight: {fileID: 71698405}
+  _levelAudio: {fileID: 0}
   _leftOpenDistance: 1
   _rightOpenDistance: 1
   _moveDuration: 0.5
@@ -70125,3 +70198,4 @@ SceneRoots:
   - {fileID: 282156422}
   - {fileID: 2053557528}
   - {fileID: 598688182}
+  - {fileID: 1050013353}

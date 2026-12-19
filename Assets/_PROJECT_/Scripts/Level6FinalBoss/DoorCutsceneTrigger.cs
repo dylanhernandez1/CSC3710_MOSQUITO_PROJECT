@@ -8,6 +8,7 @@ public class DoorCutsceneTrigger : MonoBehaviour
     public PlayerController playerMovement;
     public Camera mainCamera;
     public GameObject cutsceneCamera;
+    [SerializeField] private LevelAudioController _levelAudio;
 
     [Header("Boss Fight UI")]
     public GameObject bossHealthBar;
@@ -54,6 +55,7 @@ public class DoorCutsceneTrigger : MonoBehaviour
 
         bossHealthBar.SetActive(true);
         skeetHealthBar.SetActive(true);
+        _levelAudio.StartBossMusic();
     }
 
     void OnDestroy()
